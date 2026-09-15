@@ -31,11 +31,11 @@ Manual review and fuzz testing of Solidity protocols — oracles, proxies, perpe
 
 **Languages** — Solidity · Python · TypeScript / JavaScript · Java · C++
 
-**Security** — Echidna fuzzing · Foundry · property-based testing · oracle and proxy design review · vulnerability write-ups
+**Security** — Echidna fuzzing · Foundry · property-based testing · Oracle and Proxy design review · Vulnerability write-ups
 
 **Web** — React · Vite · Tailwind CSS · shadcn/ui · Supabase (Postgres, RLS)
 
-**Foundations** — Object-Oriented Programming · Data Structures & Algorithms · system design · economics
+**Foundations** — Object-Oriented Programming · Data Structures & Algorithms · System design · Economics
 
 ---
 
